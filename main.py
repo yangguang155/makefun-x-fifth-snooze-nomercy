@@ -7,6 +7,7 @@ Priya the blanket negotiation, and her deadpan 'Classic.' is the final
 beat. Fresh mechanism for a saturated alarm premise: no generic wake-up
 stock. Won blind round 10/10 and mutation round 8/8 against decoys; the
 dialogue variant added Priya's reply as a second punchline.
+Editor note: 129 of 139 characters, under the gate with room to spare.
 """
 
 import os
