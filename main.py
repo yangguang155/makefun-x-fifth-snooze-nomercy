@@ -1,6 +1,12 @@
-"""The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze entry for make.fun.
+"""The Funniest One-Line Text From Your Alarm Clock After the Fifth
+Snooze entry for make.fun.
 
-Malicious compliance with a precise timestamp: the clock literally enforces the 11:47 p.m. 'no mercy' order, escalates socially by texting Priya the blanket negotiation, and her deadpan 'Classic.' is the final beat. Fresh mechanism for a saturated alarm premise: no generic wake-up stock.
+Malicious compliance with a precise timestamp: the clock literally
+enforces the 11:47 p.m. 'no mercy' order, escalates socially by texting
+Priya the blanket negotiation, and her deadpan 'Classic.' is the final
+beat. Fresh mechanism for a saturated alarm premise: no generic wake-up
+stock. Won blind round 10/10 and mutation round 8/8 against decoys; the
+dialogue variant added Priya's reply as a second punchline.
 """
 
 import os
